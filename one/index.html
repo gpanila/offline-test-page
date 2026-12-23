@@ -10,4 +10,6 @@
 <section><h2>Today</h2><ul id="list"></ul></section>
 <section><h2>Copy and restore</h2><button id="export">Make a backup file</button><label>Files <input id="files" type="file" multiple></label><label>Recovery key, if encrypted <input id="key" autocomplete="off"></label><button id="restore">Restore</button></section>
 <section><h2>Phone storage test</h2><p id="ptinfo"></p><button id="ptask">Ask the phone to keep the data</button> <button id="ptfill">Fill with made-up data</button> <button id="ptcheck">Check the made-up data</button><p id="ptout" role="status"></p></section>
-<script type="module" src="app.js"></script><script type="module" src="phone.js"></script></body></html>
+<section><h2>Quit during a save</h2><p id="klinfo"></p><button id="klgo">Start saving non-stop</button><p id="klout" role="status"></p></section>
+<section><h2>Files for the restore test</h2><button id="mkfiles">Make the restore files</button><p id="mkout" role="status"></p><div id="mkbox" hidden><p>Recovery key: <strong id="mkkey"></strong></p><button id="mkcopy">Copy the key</button><p>Check code: <strong id="mkcode"></strong></p><button id="mkshare">Save the three files</button><p>If that button does nothing, tap each file here:</p><ul id="mklinks"></ul></div></section>
+<script type="module" src="app.js"></script><script type="module" src="phone.js"></script><script type="module" src="drill.js"></script></body></html>
