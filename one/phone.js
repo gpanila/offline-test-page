@@ -1,5 +1,7 @@
 // THROWAWAY TEST CODE for R01. Phone storage test (V08). Made-up data that can be worked out again, so every value can be checked.
-import './app.js'; // wait until the page itself has started
+// Safari can run this file before app.js has finished starting, even through an import, so wait for it.
+for (let i = 0; i < 1500 && !window.T; i++) await new Promise(r => setTimeout(r, 20));
+if (!window.T) { document.getElementById('ptinfo').textContent = 'The page did not start. Close it and open it again.'; throw new Error('app.js did not start'); }
 const T = window.T, $ = id => document.getElementById(id), N = 5000, P = 20, SIZE = 200000, T0 = Date.parse('2026-01-01T00:00:00Z');
 const rec = i => ({ id: 'pt-' + i, kind: 'set', at: T0 - i * 6e5, name: 'Made-up ' + i % 40, load: i % 90, reps: 1 + i % 12 });
 const pic = n => { const b = new Uint8Array(SIZE); let x = 1234567 + n * 7919; for (let i = 0; i < SIZE; i++) { x ^= x << 13; x ^= x >>> 17; x ^= x << 5; b[i] = x; } return b; };
