@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self';style-src 'self';connect-src 'self';manifest-src 'self';img-src 'self' blob:;worker-src 'self';base-uri 'none';form-action 'none'">
+<title>R01 test one</title><meta name="robots" content="noindex"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"></head><body>
+<p class="warn"><strong>Throwaway test. Made-up data only.</strong> <span id="rel"></span></p>
+<p id="msg" role="status">Starting…</p><button id="update" hidden>Use the new release</button>
+<p id="space" class="warn"></p><p id="totals"></p><p id="copy"></p><p id="held"></p>
+<section id="review" hidden><h2>Restored data waiting for you</h2><p id="rvstate"></p><div id="ask"><p>Did you delete anything after that time?</p><button id="no">No</button><button id="yes">Yes</button><button id="unsure">Not sure</button></div><ul id="groups"></ul></section>
+<section><h2>Set</h2><label>Exercise <input id="ex" value="Made-up press"></label><label>kg <input id="load" type="number" value="40"></label><label>Reps <input id="reps" type="number" value="8"></label><button id="addset">Save set</button> <button id="repeat">Repeat last set</button></section>
+<section><h2>Food</h2><label>Name <input id="food" value="Made-up rice"></label><label>kcal <input id="kcal" type="number" value="200"></label><button id="addfood">Save food</button></section>
+<section><h2>Today</h2><ul id="list"></ul></section>
+<section><h2>Copy and restore</h2><button id="export">Make a backup file</button><label>Files <input id="files" type="file" multiple></label><label>Recovery key, if encrypted <input id="key" autocomplete="off"></label><button id="restore">Restore</button></section>
+<section><h2>Phone storage test</h2><p id="ptinfo"></p><button id="ptask">Ask the phone to keep the data</button> <button id="ptfill">Fill with made-up data</button> <button id="ptcheck">Check the made-up data</button><p id="ptout" role="status"></p></section>
+<script type="module" src="app.js"></script><script type="module" src="phone.js"></script></body></html>
